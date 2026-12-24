@@ -1,3 +1,31 @@
 @theme {
-  --color-ink: #3D405B;
+  /* Brand */
+  --color-cream: #F4F1DE;
+  --color-coral: #E07A5F;
+  --color-indigo: #3D405B;
+  --color-sage: #81B29A;
+  --color-wheat: #F2CC8F;
+
+  /* Surfaces */
+  --color-canvas: #FAF8EF;
+  --color-card: #FFFDF7;
+  --color-nav: var(--color-indigo);
+  --color-selected: #FBF2DF;
+  --color-disabled: #EDEAE0;
+
+  /* Actions */
+  --color-action-primary: var(--color-coral);
+  --color-action-secondary: var(--color-indigo);
+
+  /* Text */
+  --color-ink: var(--color-indigo);
+  --color-ink-secondary: #646679;
+  --color-subtle: #E8E3D5;
+
+  /* Feedback */
+  --color-success-bg: #DFEDE3;
+  --color-success-ink: #275645;
+  --color-warning-bg: #F8DFD6;
+  --color-warning-ink: #7A3F30;
+  --color-error-bg: #F8E4DD;
 }

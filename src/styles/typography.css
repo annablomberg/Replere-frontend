@@ -20,42 +20,34 @@
 }
 
 @utility heading-display {
-  color: var(--color-ink);
   font: var(--typography-heading-display);
 }
 
 @utility heading-page-detail {
-  color: var(--color-ink);
   font: var(--typography-heading-page-detail);
 }
 
 @utility heading-section {
-  color: var(--color-ink);
   font: var(--typography-heading-section);
 }
 
 @utility heading-subheading {
-  color: var(--color-ink);
   font: var(--typography-heading-subheading);
 }
 
 @utility interface-14-regular {
-  color: var(--color-ink);
   font: var(--typography-interface-14-regular);
 }
 
 @utility interface-13-bold {
-  color: var(--color-ink);
   font: var(--typography-interface-13-bold);
 }
 
 @utility interface-12-semibold {
-  color: var(--color-ink);
   font: var(--typography-interface-12-semibold);
 }
 
 @utility interface-10-bold {
-  color: var(--color-ink);
   font: var(--typography-interface-10-bold);
   letter-spacing: var(--tracking-interface-10-bold);
 }
