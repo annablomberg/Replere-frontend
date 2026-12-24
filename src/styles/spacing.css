@@ -1,1 +1,37 @@
-/* Spacing currently uses Tailwind's default scale. */
+@theme {
+  /* Spacing */
+  --spacing-4px: 4px;
+  --spacing-8px: 8px;
+  --spacing-12px: 12px;
+  --spacing-16px: 16px;
+  --spacing-24px: 24px;
+  --spacing-32px: 32px;
+  --spacing-40px: 40px;
+  --spacing-64px: 64px;
+  --spacing-96px: 96px;
+
+  /* Additional sizes shared by width, height and size utilities */
+  --spacing-18px: 18px;
+  --spacing-20px: 20px;
+  --spacing-44px: 44px;
+  --spacing-76px: 76px;
+
+  /* Layout */
+  --container-canvas: 1440px;
+  --spacing-gutter: var(--spacing-96px);
+  --spacing-section: var(--spacing-24px);
+  --spacing-touch: var(--spacing-44px);
+
+  /* Corner radii */
+  --radius-6: 6px;
+  --radius-8: 8px;
+  --radius-10: 10px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --radius-20: 20px;
+
+  --radius-control: var(--radius-8);
+  --radius-control-lg: var(--radius-10);
+  --radius-panel: var(--radius-16);
+  --radius-hero: var(--radius-20);
+}
