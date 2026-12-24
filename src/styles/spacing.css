@@ -16,6 +16,12 @@
   --spacing-44px: 44px;
   --spacing-76px: 76px;
 
+  /* Icons */
+  --spacing-icon-sm: var(--spacing-16px);
+  --spacing-icon-md: var(--spacing-18px);
+  --spacing-icon-lg: var(--spacing-20px);
+  --spacing-icon-xl: var(--spacing-24px);
+
   /* Layout */
   --container-canvas: 1440px;
   --spacing-gutter: var(--spacing-96px);
