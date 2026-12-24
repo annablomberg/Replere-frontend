@@ -1,0 +1,61 @@
+@import "@fontsource/lora/400.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+
+@theme {
+  --font-heading: "Lora", Georgia, serif;
+  --font-sans: "Inter", sans-serif;
+
+  --typography-heading-display: normal 400 57px/71px var(--font-heading);
+  --typography-heading-page-detail: normal 400 34px/43px var(--font-heading);
+  --typography-heading-section: normal 400 28px/35px var(--font-heading);
+  --typography-heading-subheading: normal 400 24px/30px var(--font-heading);
+
+  --typography-interface-14-regular: normal 400 14px/18px var(--font-sans);
+  --typography-interface-13-bold: normal 700 13px/16px var(--font-sans);
+  --typography-interface-12-semibold: normal 600 12px/15px var(--font-sans);
+  --typography-interface-10-bold: normal 700 10px/13px var(--font-sans);
+  --tracking-interface-10-bold: 1.65px;
+}
+
+@utility heading-display {
+  color: var(--color-ink);
+  font: var(--typography-heading-display);
+}
+
+@utility heading-page-detail {
+  color: var(--color-ink);
+  font: var(--typography-heading-page-detail);
+}
+
+@utility heading-section {
+  color: var(--color-ink);
+  font: var(--typography-heading-section);
+}
+
+@utility heading-subheading {
+  color: var(--color-ink);
+  font: var(--typography-heading-subheading);
+}
+
+@utility interface-14-regular {
+  color: var(--color-ink);
+  font: var(--typography-interface-14-regular);
+}
+
+@utility interface-13-bold {
+  color: var(--color-ink);
+  font: var(--typography-interface-13-bold);
+}
+
+@utility interface-12-semibold {
+  color: var(--color-ink);
+  font: var(--typography-interface-12-semibold);
+}
+
+@utility interface-10-bold {
+  color: var(--color-ink);
+  font: var(--typography-interface-10-bold);
+  letter-spacing: var(--tracking-interface-10-bold);
+}
